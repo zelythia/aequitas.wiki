@@ -11,7 +11,7 @@ The Sampling pedestals cannot be directly be adjacent to the crafting pedestal a
 Essence Pillars can be found on the surface of the overworld. They mainly consist of Petrified essence, which as no use at te moment. At the core of each Pillar are one of three Essence Blocks: Primal, Primordial or Pristine. Theses can again be surrounded by Essence Blocks of a lesser tier.
 
 # Collection Bowls 
-Collection Bowl allow you to generate Items from nothing. There are three tiers of the Collection Bowl. Higher tier bowls generate items faster and have more inventory space. They each require a supporting Structure to work _(Use [Patchouli](https://modrinth.com/mod/patchouli) for visualisation)_. The floor pattern and pillars of the structure can consist of any Infused Stone Blocks.
+Collection Bowl allow you to generate Items from nothing. The Items differ depending on the Biome and the Dimension. (Use EMI/REI to see which Items are generated in wich Biome and Dimension) There are three tiers of the Collection Bowl. Higher tier bowls generate items faster and have more inventory space. They each require a supporting Structure to work _(Use [Patchouli](https://modrinth.com/mod/patchouli) for visualisation)_. The floor pattern and pillars of the structure can consist of any Infused Stone Blocks.
 
 **Required Resources:**
 * Collection Bowl I: 5 Primal Catalysts, 4 Chiseled Infused Stone, 29 Infused Stone
