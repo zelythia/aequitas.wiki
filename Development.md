@@ -3,11 +3,14 @@ Aequtias calculates most item essence values via their crafting recipes, so only
 Aequitas tries to natively support many third party mods. If you'd like your mod to be supported either include the files listed below inside your own mod or create a Pull request.\
 Modpack developers can add custom values by including the files via a data pack.
 
-The files need to be located inside: _**/resources/data/aequitas/essence/**_. The custom values will only be used if the mod with the id _(listed below as you_mod_id)_ is loaded.
+The files need to be located inside: _**/resources/data/aequitas/essence/**_. The custom values will only be used if the mod with the id _(listed below as you_mod_id)_ is loaded.\
+When adding custom data you should always prefer adding custom recipes that depend on vanilla items rather than adding custom values. E.g. instead of adding a custom value for a _Ruby_, you should add a custom recipe for _1 Diamond = 1 Ruby_. This makes it easier for mod developers to change item value and keep the game balanced.
+
+For an examples see: [aequitas](https://github.com/zelythia/aequitas/tree/1.20.1/src/main/resources/data/aequitas/essence)
 
 ### Custom Item Values:
 Custom item files are loaded by their priority (0 being the lowest). _[So if you want to override item values by other mods use a high value]_\
-For an example see: [aequitas](https://github.com/zelythia/aequitas/tree/1.20.1/src/main/resources/data/aequitas/essence)
+Inside the values entry, the first value for an item will be chosen and it won't be overridden. So you should first declare custom values for items and then for tags.
 
 _**values.json**_:
 ```
