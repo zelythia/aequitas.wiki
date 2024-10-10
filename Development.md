@@ -58,8 +58,8 @@ _**crafting_cost.json**_:
 ```
 
 ### Custom Essence Bowl Loot
-You can add [Entries](https://minecraft.wiki/w/Loot_table#Entry) to the default loot pool of the Collection Bowl loot tables for each biome and dimension
-\Note: When adding tag entries, they should always be expanded
+You can add [Entries](https://minecraft.wiki/w/Loot_table#Entry) to the default loot pool of the Collection Bowl loot tables for each biome and dimension.\
+Note: When adding tag entries, they should always be expanded
 
 _**collection_bowl.json**_:
 ```
