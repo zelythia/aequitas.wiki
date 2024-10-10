@@ -9,7 +9,7 @@ When adding custom data you should always prefer adding custom recipes that depe
 For an examples see: [aequitas](https://github.com/zelythia/aequitas/tree/1.20.1/src/main/resources/data/aequitas/essence)
 
 ### Custom Item Values:
-Custom item files are loaded by their priority (0 being the lowest). _[So if you want to override item values by other mods use a high value]_\
+Custom item files also support item tags and are loaded by their priority (0 being the lowest). _[So if you want to override item values by other mods use a high value]_\
 Inside the values entry, the first value for an item will be chosen and it won't be overridden. So you should first declare custom values for items and then for tags.
 
 _**values.json**_:
@@ -20,6 +20,8 @@ _**values.json**_:
     "values": {
       "mod_id:item_id": value,
       "another_mod:another_item": value
+
+      "#mod_id:tag_id": value
     }
   },
   ...
@@ -72,7 +74,7 @@ _**collection_bowl.json**_:
       {
         "type": "minecraft:item"
         "name": "mod_id:item_id"
-        "weight": 1
+        "weight": weight
       },
       ...
     ],
