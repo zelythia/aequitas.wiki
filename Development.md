@@ -10,7 +10,8 @@ For an examples see: [aequitas](https://github.com/zelythia/aequitas/tree/1.20.1
 
 ### Custom Item Values:
 Custom item files also support item tags and are loaded by their priority (0 being the lowest). _[So if you want to override item values by other mods use a high value]_\
-Inside the values entry, the first value for an item will be chosen and it won't be overridden. So you should first declare custom values for items and then for tags.
+Inside the values entry, the first value for an item will be chosen and it won't be overridden. So you should first declare custom values for items and then for tags.\
+To disable essence calculation for an item set to: -1
 
 _**values.json**_:
 ```
@@ -19,7 +20,8 @@ _**values.json**_:
     "priority": 0
     "values": {
       "mod_id:item_id": value,
-      "another_mod:another_item": value
+      "another_mod:another_item": value,
+      "mod_id:disabled_item": -1
 
       "#mod_id:tag_id": value
     }
